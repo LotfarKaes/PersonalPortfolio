@@ -1,14 +1,24 @@
 import { AppLayout } from "@/components/layout/AppLayout";
+import { AboutSection } from "@/sections/AboutSection";
+import { ContactSection } from "@/sections/ContactSection";
+import { EducationSection } from "@/sections/EducationSection";
+import { ExperienceSection } from "@/sections/ExperienceSection";
 import { HeroSection } from "@/sections/HeroSection";
 import { Marquee } from "@/sections/Marquee";
-import { SectionPlaceholders } from "@/sections/SectionPlaceholders";
+import { ProjectsSection } from "@/sections/ProjectsSection";
+import { SkillsSection } from "@/sections/SkillsSection";
 
 function App() {
   return (
     <AppLayout>
       <HeroSection />
       <Marquee />
-      <SectionPlaceholders />
+      <AboutSection />
+      <SkillsSection />
+      <ExperienceSection />
+      <ProjectsSection />
+      <EducationSection />
+      <ContactSection />
     </AppLayout>
   );
 }

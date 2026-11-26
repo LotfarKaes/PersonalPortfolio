@@ -5,11 +5,12 @@ import { Container } from "@/components/ui/Container";
 type SectionProps = {
   id: string;
   children: ReactNode;
-  /** Big faded number in the corner — same as data-num on the HTML site */
   sectionNumber?: string;
-  /** Gray band background — same as .section--alt */
   alt?: boolean;
   className?: string;
+  containerClassName?: string;
+  /** Decorative blobs etc. (e.g. contact section) */
+  decor?: ReactNode;
 };
 
 export function Section({
@@ -18,6 +19,8 @@ export function Section({
   sectionNumber,
   alt,
   className,
+  containerClassName,
+  decor,
 }: SectionProps) {
   return (
     <section
@@ -25,7 +28,8 @@ export function Section({
       className={cn("section", alt && "section--alt", className)}
       data-num={sectionNumber}
     >
-      <Container>{children}</Container>
+      {decor}
+      <Container className={containerClassName}>{children}</Container>
     </section>
   );
 }

@@ -59,28 +59,28 @@ Copy this into your notes and tick boxes when done.
 
 ---
 
-### Step 4 — Two languages (EN / SV) 👈 you are here
+### Step 4 — Two languages (EN / SV) ✅
 
-- [ ] Click SV — hero + nav change to Swedish
-- [ ] Click EN — back to English
-- [ ] Refresh page — language stays the same
-- [ ] Browser tab title changes with language
-- [ ] Read `src/i18n/copy.ts` and `useI18n()`
-- [ ] Git commit + push
+- [x] Click SV — hero + nav change to Swedish
+- [x] Click EN — back to English
+- [x] Refresh page — language stays the same
+- [x] Browser tab title changes with language
+- [x] Read `src/i18n/copy.ts` and `useI18n()`
+- [x] Git commit + push
 
 **Learn more:** [STEP-04.md](./STEP-04.md)
 
 ---
 
-### Step 5 — Rest of the CV pages
+### Step 5 — Rest of the CV pages 👈 you are here
 
-- [ ] About
-- [ ] Skills (bars + chips)
-- [ ] Experience (timeline)
-- [ ] Projects
-- [ ] Education
-- [ ] Contact
+- [ ] Scroll all six sections (About → Contact)
+- [ ] Skill bars fill on scroll
+- [ ] EN/SV on section text
+- [ ] Copy email on Contact works
 - [ ] Git commit + push
+
+**Learn more:** [STEP-05.md](./STEP-05.md)
 
 ---
 
