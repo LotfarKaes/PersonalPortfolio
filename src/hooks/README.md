@@ -6,5 +6,4 @@
 | `useActiveSection` | Bold nav link for current section |
 | `useTypingEffect` | Hero typewriter line |
 | `useTheme` | Light / dark on `<html data-theme>` |
-
-Step 6 may add scroll-reveal and back-to-top hooks here.
+| `useBackToTop` | Show back-to-top after 600px scroll |

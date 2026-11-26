@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { BackToTop } from "@/components/layout/BackToTop";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -15,6 +16,7 @@ export function AppLayout({ children }: AppLayoutProps) {
       <SiteHeader />
       <main id="main">{children}</main>
       <SiteFooter />
+      <BackToTop />
     </div>
   );
 }

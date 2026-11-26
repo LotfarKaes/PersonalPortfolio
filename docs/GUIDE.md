@@ -72,27 +72,32 @@ Copy this into your notes and tick boxes when done.
 
 ---
 
-### Step 5 — Rest of the CV pages 👈 you are here
+### Step 5 — Rest of the CV pages ✅
 
-- [ ] Scroll all six sections (About → Contact)
-- [ ] Skill bars fill on scroll
-- [ ] EN/SV on section text
-- [ ] Copy email on Contact works
-- [ ] Git commit + push
+- [x] Scroll all six sections (About → Contact)
+- [x] Skill bars fill on scroll
+- [x] EN/SV on section text
+- [x] Copy email on Contact works
+- [x] Git commit + push
 
 **Learn more:** [STEP-05.md](./STEP-05.md)
 
 ---
 
-### Step 6 — Magic polish
+### Step 6 — Magic polish + deploy 👈 you are here
 
-- [x] Dark / light theme toggle (started in Step 3)
-- [ ] Scroll animations (reveal)
-- [ ] Typing line in hero
-- [ ] Back-to-top button
-- [ ] Copy email button
-- [ ] Final `npm run build` test
+- [x] Dark / light theme toggle
+- [x] Scroll reveal animations
+- [x] Typing line in hero
+- [x] Back-to-top button
+- [x] Copy email button
+- [ ] Escape closes mobile menu
+- [ ] Print preview (Ctrl+P)
+- [ ] `npm run build` + `npm run preview`
+- [ ] Deploy to Vercel/Netlify (optional)
 - [ ] Git commit + push
+
+**Learn more:** [STEP-06.md](./STEP-06.md)
 
 ---
 

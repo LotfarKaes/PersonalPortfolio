@@ -19,8 +19,8 @@ npm run dev
 | 2 | Layout + reusable components | [STEP-02.md](docs/STEP-02.md) |
 | 3 | Hero + navigation | [STEP-03.md](docs/STEP-03.md) |
 | 4 | i18n (EN/SV) | [STEP-04.md](docs/STEP-04.md) |
-| **5** | All CV sections **(current)** | [STEP-05.md](docs/STEP-05.md) |
-| 6 | Motion polish + deploy | — |
+| 5 | All CV sections | [STEP-05.md](docs/STEP-05.md) |
+| **6** | Polish + deploy **(current / finale)** | [STEP-06.md](docs/STEP-06.md) |
 
 Commit and push after each step.
 

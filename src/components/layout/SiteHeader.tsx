@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Brand } from "@/components/brand/Brand";
 import { IconArrowRight } from "@/components/icons/IconArrowRight";
 import { LanguageToggle } from "@/components/navigation/LanguageToggle";
@@ -25,6 +25,22 @@ export function SiteHeader() {
   const closeMenu = useCallback(() => {
     setMenuOpen(false);
   }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuOpen]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeMenu();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [menuOpen, closeMenu]);
 
   const toggleMenu = () => {
     setMenuOpen((open) => !open);
