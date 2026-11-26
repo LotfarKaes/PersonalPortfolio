@@ -1,4 +1,5 @@
 export { Button } from "@/components/ui/Button";
+export { IconButton } from "@/components/ui/IconButton";
 export type { ButtonProps } from "@/components/ui/Button";
 export { Card, CardText, CardTitle } from "@/components/ui/Card";
 export { Chip, ChipList } from "@/components/ui/Chip";

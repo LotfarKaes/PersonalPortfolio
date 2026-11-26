@@ -31,27 +31,31 @@ Copy this into your notes and tick boxes when done.
 
 ---
 
-### Step 2 — Sort the drawers + shared bricks 👈 you are here
+### Step 2 — Sort the drawers + shared bricks ✅
 
-- [ ] Run `npm run dev` and scroll the new demo page
-- [ ] See **footer** with brand + copyright
-- [ ] Click **Skip to content** with Tab key (accessibility)
-- [ ] Try **Get in touch** and **Download CV** buttons
-- [ ] Read `src/config/site.ts` — your name, email, links in one place
-- [ ] Open `src/components/ui/Button.tsx` — learn what a **prop** is
-- [ ] Git commit + push
+- [x] Run `npm run dev` and scroll the new demo page
+- [x] See **footer** with brand + copyright
+- [x] Click **Skip to content** with Tab key (accessibility)
+- [x] Try **Get in touch** and **Download CV** buttons
+- [x] Read `src/config/site.ts` — your name, email, links in one place
+- [x] Open `src/components/ui/Button.tsx` — learn what a **prop** is
+- [x] Git commit + push
 
 **Learn more:** [STEP-02.md](./STEP-02.md)
 
 ---
 
-### Step 3 — Top of the house (nav + hero)
+### Step 3 — Top of the house (nav + hero) 👈 you are here
 
 - [ ] Fixed header with links (About, Skills, …)
 - [ ] Mobile burger menu
 - [ ] Hero section with profile photo card
+- [ ] Typing line under your name
 - [ ] Marquee tech strip
+- [ ] Theme toggle (moon / sun)
 - [ ] Git commit + push
+
+**Learn more:** [STEP-03.md](./STEP-03.md)
 
 ---
 
@@ -78,7 +82,7 @@ Copy this into your notes and tick boxes when done.
 
 ### Step 6 — Magic polish
 
-- [ ] Dark / light theme toggle
+- [x] Dark / light theme toggle (started in Step 3)
 - [ ] Scroll animations (reveal)
 - [ ] Typing line in hero
 - [ ] Back-to-top button

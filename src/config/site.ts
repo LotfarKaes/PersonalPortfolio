@@ -12,4 +12,5 @@ export const site = {
   linkedIn: "https://www.linkedin.com/in/lotfar-kaes",
   cvPdf: "/assets/Lotfar_Kaes_CV.pdf",
   cvDownloadName: "Lotfar_Kaes_CV.pdf",
+  profilePhoto: "/assets/profile.jpg",
 } as const;
