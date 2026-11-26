@@ -116,4 +116,4 @@ In Step 2 you will see:
 - [ ] `public/assets/profile.jpg` exists
 - [ ] You committed and pushed Step 1
 
-When ready, ask for **Step 2** (folder structure + base layout + design system utilities).
+When ready, continue with **Step 2** — [STEP-02.md](./STEP-02.md) and the master list in [GUIDE.md](./GUIDE.md).

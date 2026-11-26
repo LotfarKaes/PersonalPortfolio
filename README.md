@@ -11,16 +11,18 @@ npm run dev
 
 ## Learning path
 
-Build step-by-step and commit after each step:
+**Start here:** [docs/GUIDE.md](docs/GUIDE.md) — simple to-do list for every step (beginner-friendly).
 
-| Step | Topic |
-|------|--------|
-| **1** | Project setup (current) — see [docs/STEP-01.md](docs/STEP-01.md) |
-| 2 | Folder structure, layout shell, shared UI primitives |
-| 3 | Hero + navigation |
-| 4 | i18n (EN/SV) |
-| 5 | Remaining sections |
-| 6 | Theme, motion, polish |
+| Step | Topic | Guide |
+|------|--------|--------|
+| 1 | Project setup | [STEP-01.md](docs/STEP-01.md) |
+| **2** | Layout + reusable components **(current)** | [STEP-02.md](docs/STEP-02.md) |
+| 3 | Hero + navigation | — |
+| 4 | i18n (EN/SV) | — |
+| 5 | Remaining sections | — |
+| 6 | Theme, motion, polish | — |
+
+Commit and push after each step.
 
 ## Source template
 

@@ -47,10 +47,21 @@
   }
 
   body {
-    @apply bg-bg text-ink font-body leading-relaxed;
+    @apply bg-bg text-ink font-body leading-relaxed overflow-x-hidden;
     transition:
       background 0.4s var(--ease-out),
       color 0.4s var(--ease-out);
+  }
+
+  /* Soft paper texture — same idea as the HTML CV */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
   h1,
@@ -75,7 +86,128 @@
     @apply mx-auto w-full max-w-[1100px] px-[4%];
   }
 
+  .skip-link {
+    @apply fixed left-4 z-[100] rounded-b-xl bg-primary px-5 py-2.5 font-semibold text-on-primary;
+    top: -100%;
+    transition: top 0.3s var(--ease-out);
+  }
+  .skip-link:focus {
+    top: 0;
+  }
+
+  .section {
+    @apply relative py-[clamp(4.5rem,9vw,7.5rem)];
+  }
+  .section--alt {
+    @apply border-y border-border bg-surface-2;
+  }
+  .section::before {
+    content: attr(data-num);
+    @apply pointer-events-none absolute top-6 right-[4%] font-display text-[clamp(5rem,14vw,10rem)] leading-none font-bold text-ink italic select-none;
+    opacity: 0.05;
+  }
+  .section:not([data-num])::before,
+  .section[data-num=""]::before {
+    content: none;
+  }
+
+  .section__head {
+  margin-bottom: clamp(2.2rem, 5vw, 3.2rem);
+    max-width: 40rem;
+  }
+  .eyebrow {
+    @apply mb-3 font-display text-[1.02rem] text-accent italic;
+  }
+  .section__title {
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    letter-spacing: -0.01em;
+  }
+  .section__title em {
+    @apply text-accent not-italic;
+  }
+
+  .icon {
+    @apply h-[1.15em] w-[1.15em] shrink-0;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-[0.95rem] font-semibold tracking-wide transition-[transform,box-shadow,background,color] duration-[450ms];
+    transition-timing-function: var(--ease-out);
+  }
+  .btn:hover {
+    @apply -translate-y-0.5;
+  }
+  .btn:active {
+    @apply translate-y-0;
+  }
+  .btn .icon {
+    transition: transform var(--ease-out) 0.45s;
+  }
+  .btn:hover .icon {
+    @apply translate-x-0.5;
+  }
+  .btn--primary {
+    @apply bg-primary text-on-primary;
+    box-shadow: 0 8px 20px rgba(62, 107, 79, 0.28);
+  }
+  .btn--primary:hover {
+    box-shadow: 0 12px 26px rgba(62, 107, 79, 0.36);
+  }
+  .btn--ghost {
+    @apply border-[1.5px] border-border bg-surface text-ink;
+  }
+  .btn--ghost:hover {
+    @apply border-primary text-primary-strong;
+  }
+
+  .card {
+    @apply rounded-card border border-border bg-surface p-7 shadow-[0_12px_32px_rgba(32,48,42,0.09)] transition-[transform,box-shadow] duration-[450ms];
+    transition-timing-function: var(--ease-out);
+  }
+  .card:hover {
+    @apply -translate-y-1;
+  }
+  .card__title {
+    @apply mb-5 text-[1.3rem];
+  }
+  .card__text {
+    @apply text-[0.97rem] text-ink-soft;
+  }
+
+  .chips {
+    @apply flex flex-wrap gap-2.5;
+  }
   .chip {
-    @apply rounded-full border border-border bg-surface px-3 py-1 text-sm text-ink-soft;
+    @apply inline-flex items-center rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium transition-[transform,border-color,color] duration-[450ms];
+    transition-timing-function: var(--ease-out);
+  }
+  .chip:hover {
+    @apply -translate-y-0.5 border-primary text-primary-strong;
+  }
+  .chip--soft {
+    @apply border-transparent bg-primary-soft text-primary-strong;
+  }
+
+  .brand {
+    @apply inline-flex items-center gap-2 font-display text-[1.18rem] font-semibold;
+  }
+  .brand .icon {
+    @apply h-[1.25em] w-[1.25em] text-primary;
+  }
+  .brand em {
+    @apply text-accent not-italic;
+  }
+
+  .footer {
+    @apply border-t border-border;
+  }
+  .footer__inner {
+    @apply flex flex-wrap items-center justify-between gap-4 py-8;
+  }
+  .brand--footer {
+    @apply text-[1.05rem];
+  }
+  .footer__note {
+    @apply text-[0.87rem] text-ink-soft;
   }
 }

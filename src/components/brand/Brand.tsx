@@ -1,0 +1,22 @@
+import { cn } from "@/lib/cn";
+import { IconLeaf } from "@/components/icons/IconLeaf";
+
+type BrandProps = {
+  className?: string;
+  href?: string;
+  footer?: boolean;
+};
+
+export function Brand({ className, href = "#home", footer }: BrandProps) {
+  return (
+    <a
+      className={cn("brand", footer && "brand--footer", className)}
+      href={href}
+    >
+      <IconLeaf className="icon" />
+      <span>
+        lotfar<em>.</em>kaes
+      </span>
+    </a>
+  );
+}
