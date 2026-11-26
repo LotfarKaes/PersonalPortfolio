@@ -67,6 +67,16 @@ export const COPY = {
       chip2: "Code review & TDD",
       chip3: "API design",
       chip4: "Team player",
+      githubTitle: "Git workflow in practice",
+      githubIntro:
+        "Daily commits, reviews and shipping — a snapshot of my public GitHub activity (heatmap).",
+      githubStatHighlight: "1,472",
+      githubStatLabel: "contributions in the last year",
+      githubCaption:
+        "Contribution graph from GitHub — busier greens show days with more commits and collaboration.",
+      githubImageAlt:
+        "GitHub contribution graph showing coding activity over the last year, with over 1,400 contributions",
+      githubCta: "View GitHub profile",
     },
     skills: {
       eyebrow: "( 02 ) — Tech",
@@ -123,6 +133,10 @@ export const COPY = {
       langSv:
         "<strong>Swedish</strong> — intermediate (improving in practice)",
       langEn: "<strong>English</strong> — professional working level",
+      certsTitle: "Certifications",
+      certsIntro:
+        "Verified credentials — click to open the public verification page.",
+      verifyCert: "View certificate",
     },
     contact: {
       eyebrow: "( 06 ) — Contact",
@@ -204,6 +218,16 @@ export const COPY = {
       chip2: "Kodgranskning & TDD",
       chip3: "API-design",
       chip4: "Teamspelare",
+      githubTitle: "Git i vardagen",
+      githubIntro:
+        "Dagliga commits, granskningar och leveranser — en ögonblicksbild av min offentliga GitHub-aktivitet.",
+      githubStatHighlight: "1 472",
+      githubStatLabel: "bidrag det senaste året",
+      githubCaption:
+        "Bidragskarta från GitHub — mörkare grönt visar dagar med fler commits och samarbete.",
+      githubImageAlt:
+        "GitHub-bidragskarta som visar kodaktivitet det senaste året, med över 1 400 bidrag",
+      githubCta: "Visa GitHub-profil",
     },
     skills: {
       eyebrow: "( 02 ) — Teknik",
@@ -260,6 +284,10 @@ export const COPY = {
       langSv:
         "<strong>Svenska</strong> — medelgod nivå (växer i praktiken)",
       langEn: "<strong>English</strong> — professionell arbetsnivå",
+      certsTitle: "Certifieringar",
+      certsIntro:
+        "Verifierade intyg — klicka för att öppna den offentliga verifieringssidan.",
+      verifyCert: "Visa certifikat",
     },
     contact: {
       eyebrow: "( 06 ) — Kontakt",

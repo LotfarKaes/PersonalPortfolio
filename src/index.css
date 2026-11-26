@@ -535,6 +535,57 @@
     @apply mt-6;
   }
 
+  .github-activity {
+    @apply mt-10;
+  }
+  .github-activity__head {
+    @apply mb-5 flex flex-wrap items-start justify-between gap-4;
+  }
+  .github-activity__title {
+    @apply mb-2 text-[1.3rem];
+  }
+  .github-activity__intro {
+    @apply max-w-[52ch] text-[0.95rem] leading-relaxed text-ink-soft;
+  }
+  .github-activity__stat {
+    @apply rounded-card border border-primary/20 bg-primary-soft px-4 py-3 text-right text-sm text-ink-soft;
+  }
+  .github-activity__stat strong {
+    @apply block font-display text-3xl leading-none font-semibold text-primary-strong;
+  }
+  .github-activity__figure {
+    @apply relative m-0 overflow-hidden rounded-card-lg border border-border bg-surface-2 p-2;
+    box-shadow: inset 0 0 0 1px rgb(32 48 42 / 0.06);
+  }
+  .github-activity__figure::after {
+    content: "";
+    @apply pointer-events-none absolute inset-2 rounded-[14px];
+    box-shadow: inset 0 0 72px rgb(32 48 42 / 0.14);
+  }
+  .github-activity__img {
+    @apply relative z-10 block h-auto w-full rounded-[14px] border border-border/60 bg-surface-2 object-contain;
+    /* Tones down GitHub’s white UI so it matches paper/forest theme */
+    filter: brightness(0.9) contrast(1.1) saturate(0.92);
+  }
+  .github-activity__caption {
+    @apply mt-3 px-1 text-center text-[0.82rem] text-ink-soft italic;
+  }
+  .github-activity__cta {
+    @apply mt-5;
+  }
+
+  [data-theme="dark"] .github-activity__figure {
+    @apply border-border bg-surface;
+    box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.35);
+  }
+  [data-theme="dark"] .github-activity__figure::after {
+    box-shadow: inset 0 0 90px rgb(0 0 0 / 0.45);
+  }
+  [data-theme="dark"] .github-activity__img {
+    @apply border-border/80 bg-[#101613];
+    filter: brightness(0.68) contrast(1.14) saturate(1.12);
+  }
+
   .facts__title {
     @apply mb-3 flex items-center gap-2 text-xl;
   }
@@ -735,6 +786,44 @@
   .edu__list li::before {
     content: "";
     @apply absolute top-2 left-0 h-1.5 w-1.5 rounded-full bg-accent;
+  }
+
+  .certs {
+    @apply mt-10;
+  }
+  .certs__title {
+    @apply mb-2 text-[1.3rem];
+  }
+  .certs__intro {
+    @apply mb-5 max-w-[52ch] text-[0.95rem] text-ink-soft;
+  }
+  .certs__list {
+    @apply grid list-none gap-3;
+  }
+  .cert {
+    @apply flex flex-wrap items-center justify-between gap-4 rounded-card border border-border bg-surface p-5;
+    box-shadow: var(--shadow-card);
+    transition:
+      transform 0.45s var(--ease-out),
+      border-color 0.45s var(--ease-out);
+  }
+  .cert:hover {
+    @apply -translate-y-0.5 border-primary;
+  }
+  .cert__name {
+    @apply mb-1 text-[1.05rem] font-semibold;
+  }
+  .cert__issuer {
+    @apply font-display text-[0.95rem] text-accent italic;
+  }
+  .cert__meta {
+    @apply mt-1 text-xs font-semibold tracking-wide text-ink-soft uppercase;
+  }
+  .cert__body .tags {
+    @apply mt-3;
+  }
+  .cert__link {
+    @apply shrink-0 whitespace-nowrap;
   }
 
   .contact__grid {

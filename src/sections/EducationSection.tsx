@@ -1,3 +1,4 @@
+import { CertificateList } from "@/components/certificates/CertificateList";
 import { IconAward } from "@/components/icons/IconAward";
 import { IconGradCap } from "@/components/icons/IconGradCap";
 import { Reveal } from "@/components/ui/Reveal";
@@ -42,6 +43,8 @@ export function EducationSection() {
           </div>
         </Reveal>
       </div>
+
+      <CertificateList />
     </Section>
   );
 }

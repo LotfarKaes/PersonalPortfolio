@@ -1,3 +1,4 @@
+import { GitHubActivityCard } from "@/components/github/GitHubActivityCard";
 import { IconLeaf } from "@/components/icons/IconLeaf";
 import { Chip, ChipList } from "@/components/ui/Chip";
 import { Reveal } from "@/components/ui/Reveal";
@@ -63,6 +64,8 @@ export function AboutSection() {
           <Chip soft>{a.chip4}</Chip>
         </ChipList>
       </Reveal>
+
+      <GitHubActivityCard />
     </Section>
   );
 }

@@ -10,6 +10,9 @@ export const site = {
   phoneDisplay: "072-326 48 77",
   location: "Hyllie, Malmö",
   linkedIn: "https://www.linkedin.com/in/lotfar-kaes",
+  /** Public GitHub profile — update if your username differs */
+  githubUrl: "https://github.com/LotfarKaes",
+  githubContributionsImage: "/assets/github-contributions.png",
   cvPdf: "/assets/Lotfar_Kaes_CV.pdf",
   cvDownloadName: "Lotfar_Kaes_CV.pdf",
   profilePhoto: "/assets/profile.jpg",
