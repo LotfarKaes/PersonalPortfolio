@@ -17,8 +17,8 @@ npm run dev
 |------|--------|--------|
 | 1 | Project setup | [STEP-01.md](docs/STEP-01.md) |
 | 2 | Layout + reusable components | [STEP-02.md](docs/STEP-02.md) |
-| **3** | Hero + navigation **(current)** | [STEP-03.md](docs/STEP-03.md) |
-| 4 | i18n (EN/SV) | — |
+| 3 | Hero + navigation | [STEP-03.md](docs/STEP-03.md) |
+| **4** | i18n (EN/SV) **(current)** | [STEP-04.md](docs/STEP-04.md) |
 | 5 | Remaining sections | — |
 | 6 | Theme, motion, polish | — |
 

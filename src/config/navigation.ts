@@ -1,30 +1,48 @@
+import type { NavLabelKey } from "@/i18n/types";
+
 export type NavItem = {
   href: string;
   id: string;
-  label: string;
-  /** Shown in desktop nav bar */
+  labelKey: NavLabelKey;
   desktop?: boolean;
-  /** Shown in mobile drawer */
   mobile?: boolean;
 };
 
 /** Same links as the HTML CV (Education only on mobile). */
 export const navItems: NavItem[] = [
-  { id: "about", href: "#about", label: "About", desktop: true, mobile: true },
-  { id: "skills", href: "#skills", label: "Skills", desktop: true, mobile: true },
+  { id: "about", href: "#about", labelKey: "about", desktop: true, mobile: true },
   {
-    id: "experience",
-    href: "#experience",
-    label: "Experience",
+    id: "skills",
+    href: "#skills",
+    labelKey: "skills",
     desktop: true,
     mobile: true,
   },
-  { id: "projects", href: "#projects", label: "Projects", desktop: true, mobile: true },
-  { id: "contact", href: "#contact", label: "Contact", desktop: true, mobile: true },
+  {
+    id: "experience",
+    href: "#experience",
+    labelKey: "experience",
+    desktop: true,
+    mobile: true,
+  },
+  {
+    id: "projects",
+    href: "#projects",
+    labelKey: "projects",
+    desktop: true,
+    mobile: true,
+  },
+  {
+    id: "contact",
+    href: "#contact",
+    labelKey: "contact",
+    desktop: true,
+    mobile: true,
+  },
   {
     id: "education",
     href: "#education",
-    label: "Education",
+    labelKey: "education",
     desktop: false,
     mobile: true,
   },

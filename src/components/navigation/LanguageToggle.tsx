@@ -1,11 +1,11 @@
+import type { Lang } from "@/i18n/copy";
 import { cn } from "@/lib/cn";
-
-type Lang = "en" | "sv";
 
 type LanguageToggleProps = {
   className?: string;
   mobile?: boolean;
   activeLang?: Lang;
+  ariaLabel?: string;
   onLangChange?: (lang: Lang) => void;
 };
 
@@ -31,13 +31,11 @@ function FlagSv() {
   );
 }
 
-/**
- * EN / SV buttons — UI only in Step 3. Step 4 wires real translations.
- */
 export function LanguageToggle({
   className,
   mobile,
   activeLang = "en",
+  ariaLabel = "Choose language",
   onLangChange,
 }: LanguageToggleProps) {
   const pick = (lang: Lang) => {
@@ -48,7 +46,7 @@ export function LanguageToggle({
     <div
       className={cn("lang-toggle", mobile && "lang-toggle--mobile", className)}
       role="group"
-      aria-label="Choose language"
+      aria-label={ariaLabel}
     >
       <button
         type="button"

@@ -6,7 +6,10 @@ const prefersReducedMotion = () =>
 /**
  * Typewriter line in the hero — ported from the original inline script.
  */
-export function useTypingEffect(phrases: readonly string[]) {
+export function useTypingEffect(
+  phrases: readonly string[],
+  resetKey?: string,
+) {
   const [text, setText] = useState(phrases[0] ?? "");
 
   useEffect(() => {
@@ -41,7 +44,7 @@ export function useTypingEffect(phrases: readonly string[]) {
 
     timer = setTimeout(tick, 400);
     return () => clearTimeout(timer);
-  }, [phrases]);
+  }, [phrases, resetKey]);
 
   return text;
 }

@@ -10,13 +10,13 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { IconButton } from "@/components/ui/IconButton";
 import { site } from "@/config/site";
-import { heroCopyEn } from "@/data/heroCopy.en";
+import { useI18n } from "@/i18n/I18nProvider";
 import { useTypingEffect } from "@/hooks/useTypingEffect";
 
-const copy = heroCopyEn;
-
 export function HeroSection() {
-  const typedLine = useTypingEffect(copy.typed);
+  const { lang, copy } = useI18n();
+  const h = copy.hero;
+  const typedLine = useTypingEffect(h.typed, lang);
 
   return (
     <section className="hero" id="home">
@@ -27,14 +27,13 @@ export function HeroSection() {
         <div className="hero__content">
           <p className="hero__badge">
             <span className="pulse-dot" aria-hidden />
-            <span>{copy.badge}</span>
+            <span>{h.badge}</span>
           </p>
 
-          <h1 className="hero__name">
-            Hi, I&apos;m{" "}
-            <span className="swash">{copy.greetingName}</span>
-            <span className="dot">.</span>
-          </h1>
+          <h1
+            className="hero__name"
+            dangerouslySetInnerHTML={{ __html: h.greeting }}
+          />
 
           <p className="hero__role">
             <span aria-hidden>
@@ -43,11 +42,11 @@ export function HeroSection() {
             </span>
           </p>
 
-          <p className="hero__summary">{copy.summary}</p>
+          <p className="hero__summary">{h.summary}</p>
 
           <div className="hero__cta">
             <Button href="#contact">
-              {copy.ctaContact}
+              {h.ctaContact}
               <IconArrowRight />
             </Button>
             <Button
@@ -56,7 +55,7 @@ export function HeroSection() {
               download={site.cvDownloadName}
             >
               <IconDownload />
-              {copy.ctaPdf}
+              {h.ctaPdf}
             </Button>
           </div>
 
@@ -66,18 +65,18 @@ export function HeroSection() {
                 href={site.linkedIn}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={copy.altLinkedIn}
+                aria-label={h.altLinkedIn}
               >
                 <IconLinkedIn />
               </IconButton>
             </li>
             <li>
-              <IconButton href={`mailto:${site.email}`} aria-label={copy.altEmail}>
+              <IconButton href={`mailto:${site.email}`} aria-label={h.altEmail}>
                 <IconMail />
               </IconButton>
             </li>
             <li>
-              <IconButton href={`tel:${site.phone}`} aria-label={copy.altPhone}>
+              <IconButton href={`tel:${site.phone}`} aria-label={h.altPhone}>
                 <IconPhone />
               </IconButton>
             </li>
@@ -89,26 +88,26 @@ export function HeroSection() {
             <div className="profile-card__avatar">
               <img
                 src={site.profilePhoto}
-                alt={copy.altPhoto}
+                alt={h.altPhoto}
                 width={112}
                 height={112}
                 loading="eager"
               />
             </div>
             <h2 className="profile-card__name">{site.fullName}</h2>
-            <p className="profile-card__role">{copy.role}</p>
+            <p className="profile-card__role">{h.role}</p>
             <ul className="profile-card__stats">
               <li>
                 <strong>8+</strong>
-                <span>{copy.stat1}</span>
+                <span>{h.stat1}</span>
               </li>
               <li>
                 <strong>Fullstack</strong>
-                <span>{copy.stat2}</span>
+                <span>{h.stat2}</span>
               </li>
               <li>
                 <strong>SaaS</strong>
-                <span>{copy.stat3}</span>
+                <span>{h.stat3}</span>
               </li>
             </ul>
             <p className="profile-card__note">
@@ -122,7 +121,7 @@ export function HeroSection() {
           </p>
           <p className="float-chip float-chip--two" aria-hidden>
             <IconCloud />
-            {copy.floatCloud}
+            {h.floatCloud}
           </p>
         </div>
       </Container>

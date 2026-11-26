@@ -8,12 +8,13 @@ import { desktopNav, mobileNav, navItems } from "@/config/navigation";
 import { site } from "@/config/site";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { useScrollHeader } from "@/hooks/useScrollHeader";
+import { useI18n } from "@/i18n/I18nProvider";
 import { cn } from "@/lib/cn";
 
 export function SiteHeader() {
+  const { lang, copy, setLang } = useI18n();
   const scrolled = useScrollHeader();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [lang, setLang] = useState<"en" | "sv">("en");
 
   const sectionIds = useMemo(
     () => ["home", ...navItems.map((n) => n.id)],
@@ -40,29 +41,38 @@ export function SiteHeader() {
         menuOpen && "menu-open",
       )}
     >
-      <nav className="nav container" aria-label="Main navigation">
+      <nav className="nav container" aria-label={copy.nav.label}>
         <Brand href="#home" onClick={closeMenu} />
 
         <ul className="nav__links">
           {desktopNav.map((item) => (
             <li key={item.id}>
               <a className={linkClass(item.id)} href={item.href}>
-                {item.label}
+                {copy.nav[item.labelKey]}
               </a>
             </li>
           ))}
           <li className="nav__lang-item">
-            <LanguageToggle activeLang={lang} onLangChange={setLang} />
+            <LanguageToggle
+              ariaLabel={copy.lang.group}
+              activeLang={lang}
+              onLangChange={setLang}
+            />
           </li>
         </ul>
 
         <div className="nav__actions">
-          <LanguageToggle mobile activeLang={lang} onLangChange={setLang} />
+          <LanguageToggle
+            mobile
+            ariaLabel={copy.lang.group}
+            activeLang={lang}
+            onLangChange={setLang}
+          />
           <ThemeToggle />
           <button
             className="icon-btn nav__burger"
             type="button"
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-label={menuOpen ? copy.menu.close : copy.menu.open}
             aria-expanded={menuOpen}
             aria-controls="mobileMenu"
             onClick={toggleMenu}
@@ -82,12 +92,12 @@ export function SiteHeader() {
             href={item.href}
             onClick={closeMenu}
           >
-            {item.label}
+            {copy.nav[item.labelKey]}
           </a>
         ))}
         <div className="mobile-menu__foot">
           <Button className="w-full justify-center" href={`mailto:${site.email}`}>
-            Get in touch
+            {copy.menu.cta}
             <IconArrowRight />
           </Button>
         </div>

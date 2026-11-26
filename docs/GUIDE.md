@@ -45,26 +45,30 @@ Copy this into your notes and tick boxes when done.
 
 ---
 
-### Step 3 — Top of the house (nav + hero) 👈 you are here
+### Step 3 — Top of the house (nav + hero) ✅
 
-- [ ] Fixed header with links (About, Skills, …)
-- [ ] Mobile burger menu
-- [ ] Hero section with profile photo card
-- [ ] Typing line under your name
-- [ ] Marquee tech strip
-- [ ] Theme toggle (moon / sun)
-- [ ] Git commit + push
+- [x] Fixed header with links (About, Skills, …)
+- [x] Mobile burger menu
+- [x] Hero section with profile photo card
+- [x] Typing line under your name
+- [x] Marquee tech strip
+- [x] Theme toggle (moon / sun)
+- [x] Git commit + push
 
 **Learn more:** [STEP-03.md](./STEP-03.md)
 
 ---
 
-### Step 4 — Two languages (EN / SV)
+### Step 4 — Two languages (EN / SV) 👈 you are here
 
-- [ ] Move text from old `i18n.js` into React
-- [ ] Language buttons work (EN / SV)
-- [ ] Remember choice in browser storage
+- [ ] Click SV — hero + nav change to Swedish
+- [ ] Click EN — back to English
+- [ ] Refresh page — language stays the same
+- [ ] Browser tab title changes with language
+- [ ] Read `src/i18n/copy.ts` and `useI18n()`
 - [ ] Git commit + push
+
+**Learn more:** [STEP-04.md](./STEP-04.md)
 
 ---
 
