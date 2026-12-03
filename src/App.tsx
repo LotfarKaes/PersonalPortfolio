@@ -1,3 +1,7 @@
+/**
+ * Root component: one scrollable CV page made of section components.
+ * Content and copy live in `src/config/` and `src/i18n/` — not hard-coded here.
+ */
 import { AppLayout } from "@/components/layout/AppLayout";
 import { AboutSection } from "@/sections/AboutSection";
 import { ContactSection } from "@/sections/ContactSection";

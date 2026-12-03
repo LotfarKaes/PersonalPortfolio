@@ -1,3 +1,7 @@
+/**
+ * Sticky site header: brand, section links, language/theme toggles,
+ * and a responsive mobile menu (burger) below 860px viewport width.
+ */
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Brand } from "@/components/brand/Brand";
 import { IconArrowRight } from "@/components/icons/IconArrowRight";

@@ -1,4 +1,5 @@
-import type { Lang } from "@/i18n/copy";
+import { useUserNotice } from "@/components/feedback/UserNotice";
+import { COPY, type Lang } from "@/i18n/copy";
 import { cn } from "@/lib/cn";
 
 type LanguageToggleProps = {
@@ -38,8 +39,12 @@ export function LanguageToggle({
   ariaLabel = "Choose language",
   onLangChange,
 }: LanguageToggleProps) {
+  const { showNotice } = useUserNotice();
+
   const pick = (lang: Lang) => {
+    if (lang === activeLang) return;
     onLangChange?.(lang);
+    showNotice(COPY[lang].notices.languageChanged);
   };
 
   return (

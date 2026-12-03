@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useUserNotice } from "@/components/feedback/UserNotice";
 import { IconCheck } from "@/components/icons/IconCheck";
 import { IconCopy } from "@/components/icons/IconCopy";
 import { IconButton } from "@/components/ui/IconButton";
@@ -9,29 +10,41 @@ type CopyEmailButtonProps = {
   email: string;
 };
 
+/** Copies the contact email and tells the user clearly if it worked or not. */
 export function CopyEmailButton({ email }: CopyEmailButtonProps) {
   const { copy } = useI18n();
+  const { showNotice } = useUserNotice();
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
+    let didCopy = false;
+
     try {
       await navigator.clipboard.writeText(email);
+      didCopy = true;
     } catch {
-      const area = document.createElement("textarea");
-      area.value = email;
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
+      const fallbackArea = document.createElement("textarea");
+      fallbackArea.value = email;
+      fallbackArea.setAttribute("readonly", "");
+      fallbackArea.style.position = "fixed";
+      fallbackArea.style.left = "-9999px";
+      document.body.appendChild(fallbackArea);
+      fallbackArea.select();
       try {
-        document.execCommand("copy");
+        didCopy = document.execCommand("copy");
       } catch {
-        /* ignore */
+        didCopy = false;
       }
-      document.body.removeChild(area);
+      document.body.removeChild(fallbackArea);
     }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+
+    if (didCopy) {
+      setCopied(true);
+      showNotice(copy.notices.emailCopied);
+      setTimeout(() => setCopied(false), 2000);
+    } else {
+      showNotice(copy.notices.emailCopyFailed);
+    }
   };
 
   return (

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/*
+ * Global styles for the portfolio CV.
+ * Sections: design tokens → base → components → utilities → breakpoints
+ * Responsive: 860px (nav), 960px (grids), 560px (phone), 400px (small phone)
+ */
+
 /* ── Design tokens from your original style.css (light + dark) ── */
 @theme {
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
@@ -915,6 +921,21 @@
   @apply -translate-y-1;
 }
 
+/* Friendly on-screen messages (copy, language, etc.) */
+.user-notice {
+  @apply pointer-events-none fixed bottom-24 left-1/2 z-[70] max-w-[min(90vw,24rem)] -translate-x-1/2 rounded-2xl border border-border bg-surface px-5 py-3 text-center text-sm font-medium text-ink;
+  box-shadow: var(--shadow-card);
+  opacity: 0;
+  transform: translate(-50%, 12px);
+  transition:
+    opacity 0.35s var(--ease-out),
+    transform 0.35s var(--ease-out);
+}
+.user-notice--show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
 @keyframes drift {
   from {
     transform: translate(0, 0) scale(1);
@@ -1020,6 +1041,21 @@
 }
 
 @media (max-width: 560px) {
+  .container {
+    @apply px-[5%];
+  }
+  .github-activity__head {
+    @apply flex-col items-stretch;
+  }
+  .github-activity__stat {
+    @apply text-left;
+  }
+  .cert {
+    @apply flex-col items-start;
+  }
+  .footer__inner {
+    @apply flex-col items-start text-left;
+  }
   .hero {
     @apply pt-[6.5rem];
   }
@@ -1049,6 +1085,18 @@
   }
   .contact__card {
     @apply p-7;
+  }
+}
+
+@media (max-width: 400px) {
+  .marquee__group li {
+    @apply text-[0.92rem];
+  }
+  .section__title {
+    font-size: clamp(1.65rem, 8vw, 2rem);
+  }
+  .user-notice {
+    @apply bottom-20 text-xs;
   }
 }
 

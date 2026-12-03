@@ -1,3 +1,7 @@
+/**
+ * Provides English/Swedish copy and persists the visitor's language choice.
+ * Updates `<html lang>`, page title, and meta description when language changes.
+ */
 import {
   createContext,
   useCallback,

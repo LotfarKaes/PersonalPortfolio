@@ -152,6 +152,12 @@ export const COPY = {
       send: "Send email",
       pdf: "Download PDF CV",
     },
+    notices: {
+      languageChanged: "Site language set to English",
+      emailCopied: "Email address copied to your clipboard",
+      emailCopyFailed:
+        "Could not copy the email. You can still tap the address to send a message.",
+    },
     toTop: "Back to top",
   },
   sv: {
@@ -302,6 +308,12 @@ export const COPY = {
         "“Jag gillar att göra komplexa behov enkla i mjukvara som folk faktiskt vill använda.”",
       send: "Skicka e-post",
       pdf: "Ladda ner PDF-CV",
+    },
+    notices: {
+      languageChanged: "Språk på sidan: Svenska",
+      emailCopied: "E-postadressen är kopierad till urklipp",
+      emailCopyFailed:
+        "Kunde inte kopiera e-posten. Du kan fortfarande klicka på adressen för att skicka ett meddelande.",
     },
     toTop: "Tillbaka till toppen",
   },
