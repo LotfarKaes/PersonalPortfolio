@@ -10,6 +10,7 @@ import { ExperienceSection } from "@/sections/ExperienceSection";
 import { HeroSection } from "@/sections/HeroSection";
 import { Marquee } from "@/sections/Marquee";
 import { ProjectsSection } from "@/sections/ProjectsSection";
+import { ReferencesSection } from "@/sections/ReferencesSection";
 import { ServicesSection } from "@/sections/ServicesSection";
 import { SkillsSection } from "@/sections/SkillsSection";
 
@@ -23,6 +24,7 @@ function App() {
       <ExperienceSection />
       <ProjectsSection />
       <ServicesSection />
+      <ReferencesSection />
       <EducationSection />
       <ContactSection />
     </AppLayout>

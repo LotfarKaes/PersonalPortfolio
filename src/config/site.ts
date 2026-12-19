@@ -9,7 +9,7 @@ export const site = {
   fullName: "Lotfar Kaes",
   email: "lotfar.kaes@gmail.com",
   location: "Hyllie, Malmö",
-  linkedIn: "https://www.linkedin.com/in/lotfar-kaes",
+  linkedIn: "https://www.linkedin.com/in/lotfar-kaes/",
   githubUrl: "https://github.com/LotfarKaes",
   githubContributionsImage: "/assets/github-contributions.png",
   /** Add `public/assets/Lotfar_Kaes_CV_English.pdf` and keep this path in sync. */

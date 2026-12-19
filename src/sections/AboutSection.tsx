@@ -49,7 +49,7 @@ export function AboutSection() {
             </li>
             <li>
               <span>{a.factWork}</span>
-              <strong>Agilt · TDD · SCRUM</strong>
+              <strong>{a.factWorkVal}</strong>
             </li>
           </ul>
           </aside>

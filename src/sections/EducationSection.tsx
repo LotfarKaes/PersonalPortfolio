@@ -11,7 +11,7 @@ export function EducationSection() {
   const ed = copy.education;
 
   return (
-    <Section id="education" sectionNumber="06">
+    <Section id="education" sectionNumber="07">
       <Reveal>
         <SectionHeader eyebrow={ed.eyebrow} titleHtml={ed.title} />
       </Reveal>

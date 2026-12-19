@@ -22,7 +22,7 @@ export function ContactSection() {
   return (
     <Section
       id="contact"
-      sectionNumber="07"
+      sectionNumber="08"
       containerClassName="contact__grid"
       decor={<div className="blob blob--c" aria-hidden />}
     >

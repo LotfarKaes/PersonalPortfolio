@@ -1,4 +1,5 @@
 import type { NavLabelKey } from "@/i18n/types";
+import { SHOW_REFERENCES } from "@/config/referencesNav";
 
 export type NavItem = {
   href: string;
@@ -39,6 +40,17 @@ export const navItems: NavItem[] = [
     desktop: true,
     mobile: true,
   },
+  ...(SHOW_REFERENCES
+    ? [
+        {
+          id: "references",
+          href: "#references",
+          labelKey: "references" as const,
+          desktop: true,
+          mobile: true,
+        },
+      ]
+    : []),
   {
     id: "contact",
     href: "#contact",
