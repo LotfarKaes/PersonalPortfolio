@@ -4,19 +4,21 @@ import { IconCloud } from "@/components/icons/IconCloud";
 import { IconDownload } from "@/components/icons/IconDownload";
 import { IconLinkedIn } from "@/components/icons/IconLinkedIn";
 import { IconMail } from "@/components/icons/IconMail";
-import { IconPhone } from "@/components/icons/IconPhone";
 import { IconPin } from "@/components/icons/IconPin";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { IconButton } from "@/components/ui/IconButton";
 import { site } from "@/config/site";
 import { useI18n } from "@/i18n/I18nProvider";
+import { getBookingHref } from "@/lib/booking";
+import { cvDownloadForLang } from "@/lib/cv";
 import { useTypingEffect } from "@/hooks/useTypingEffect";
 
 export function HeroSection() {
   const { lang, copy } = useI18n();
   const h = copy.hero;
   const typedLine = useTypingEffect(h.typed, lang);
+  const cv = cvDownloadForLang(lang);
 
   return (
     <section className="hero" id="home">
@@ -45,19 +47,21 @@ export function HeroSection() {
           <p className="hero__summary">{h.summary}</p>
 
           <div className="hero__cta">
-            <Button href="#contact">
-              {h.ctaContact}
+            <Button href={getBookingHref()}>
+              {h.ctaBook}
               <IconArrowRight />
             </Button>
             <Button
               variant="ghost"
-              href={site.cvPdf}
-              download={site.cvDownloadName}
+              href={cv.href}
+              download={cv.download}
             >
               <IconDownload />
               {h.ctaPdf}
             </Button>
           </div>
+
+          <p className="hero__availability">{h.availability}</p>
 
           <ul className="hero__socials">
             <li>
@@ -73,11 +77,6 @@ export function HeroSection() {
             <li>
               <IconButton href={`mailto:${site.email}`} aria-label={h.altEmail}>
                 <IconMail />
-              </IconButton>
-            </li>
-            <li>
-              <IconButton href={`tel:${site.phone}`} aria-label={h.altPhone}>
-                <IconPhone />
               </IconButton>
             </li>
           </ul>

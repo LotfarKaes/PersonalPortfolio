@@ -9,6 +9,7 @@ export const experienceItems = [
     whenKey: "e2when" as const,
     roleKey: "e2role" as const,
     descKey: "e2desc" as const,
+    leadKey: "e2lead" as const,
     tags: ["Laravel", "Vue.js", "Docker", "TDD"],
   },
   {

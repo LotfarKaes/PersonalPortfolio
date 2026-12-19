@@ -33,6 +33,13 @@ export const navItems: NavItem[] = [
     mobile: true,
   },
   {
+    id: "services",
+    href: "#services",
+    labelKey: "services",
+    desktop: true,
+    mobile: true,
+  },
+  {
     id: "contact",
     href: "#contact",
     labelKey: "contact",

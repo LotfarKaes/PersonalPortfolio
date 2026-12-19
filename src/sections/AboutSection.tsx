@@ -33,7 +33,7 @@ export function AboutSection() {
           <ul className="facts__list">
             <li>
               <span>{a.factName}</span>
-              <strong>{site.fullName}</strong>
+              <strong>{a.factNameValue}</strong>
             </li>
             <li>
               <span>{a.factLive}</span>

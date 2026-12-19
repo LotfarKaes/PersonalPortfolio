@@ -18,7 +18,7 @@ export const certificates: Certificate[] = [
     title: "Foundational C# with Microsoft Developer Certificate",
     issuer: "freeCodeCamp · Microsoft",
     verifyUrl:
-      "https://www.freecodecamp.org/certification/lotkae/foundational-c-sharp-with-microsoft",
+      "https://freecodecamp.org/certification/lotkae/foundational-c-sharp-with-microsoft",
     tags: ["C#", "freeCodeCamp", "Microsoft"],
   },
 ];

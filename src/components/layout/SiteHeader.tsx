@@ -9,7 +9,7 @@ import { LanguageToggle } from "@/components/navigation/LanguageToggle";
 import { ThemeToggle } from "@/components/navigation/ThemeToggle";
 import { Button } from "@/components/ui/Button";
 import { desktopNav, mobileNav, navItems } from "@/config/navigation";
-import { site } from "@/config/site";
+import { getBookingHref } from "@/lib/booking";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { useScrollHeader } from "@/hooks/useScrollHeader";
 import { useI18n } from "@/i18n/I18nProvider";
@@ -116,7 +116,7 @@ export function SiteHeader() {
           </a>
         ))}
         <div className="mobile-menu__foot">
-          <Button className="w-full justify-center" href={`mailto:${site.email}`}>
+          <Button className="w-full justify-center" href={getBookingHref()}>
             {copy.menu.cta}
             <IconArrowRight />
           </Button>

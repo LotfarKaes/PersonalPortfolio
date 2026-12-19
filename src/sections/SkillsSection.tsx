@@ -1,10 +1,8 @@
-import type { CSSProperties } from "react";
-import { CardText, CardTitle } from "@/components/ui/Card";
 import { Chip } from "@/components/ui/Chip";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { skillBars, stackChips } from "@/config/skillsContent";
+import { skillGroups } from "@/config/skillsContent";
 import { useI18n } from "@/i18n/I18nProvider";
 
 export function SkillsSection() {
@@ -15,52 +13,24 @@ export function SkillsSection() {
     <Section id="skills" sectionNumber="02" alt>
       <Reveal>
         <SectionHeader eyebrow={s.eyebrow} titleHtml={s.title} />
+        <p className="skills__intro">{s.intro}</p>
       </Reveal>
 
-      <div className="skills__grid">
-        <Reveal className="card skill-bars">
-          <CardTitle>{s.core}</CardTitle>
-          <ul>
-            {skillBars.map((bar) => {
-              const label =
-                "labelKey" in bar ? s[bar.labelKey] : bar.label;
-              return (
-                <li key={label} className="bar">
-                  <p className="bar__top">
-                    <span>{label}</span>
-                    <b>{bar.value}%</b>
-                  </p>
-                  <div className="bar__track">
-                    <span
-                      className="bar__fill"
-                      style={
-                        {
-                          "--value": `${bar.value}%`,
-                        } as CSSProperties
-                      }
-                    />
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-          <p className="skill-bars__hint">{s.barHint}</p>
-        </Reveal>
-
-        <div className="skills__side">
-          <Reveal className="card" delay="0.12s">
-            <CardTitle>{s.stack}</CardTitle>
+      <div className="skills__groups">
+        {skillGroups.map((group, index) => (
+          <Reveal
+            key={group.titleKey}
+            className="card skills__group-card"
+            delay={index === 0 ? undefined : `${index * 0.07}s`}
+          >
+            <h3 className="skills__group-title">{s[group.titleKey]}</h3>
             <ul className="chips">
-              {stackChips.map((name) => (
+              {group.skills.map((name) => (
                 <Chip key={name}>{name}</Chip>
               ))}
             </ul>
           </Reveal>
-          <Reveal className="card" delay="0.2s">
-            <CardTitle>{s.aiTitle}</CardTitle>
-            <CardText>{s.aiText}</CardText>
-          </Reveal>
-        </div>
+        ))}
       </div>
     </Section>
   );

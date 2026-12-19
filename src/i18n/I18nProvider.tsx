@@ -11,6 +11,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { site } from "@/config/site";
 import { COPY, defaultLang, type CopyPack, type Lang } from "@/i18n/copy";
 
 type I18nContextValue = {
@@ -31,14 +32,34 @@ function readStoredLang(): Lang {
   return defaultLang;
 }
 
+function setMetaContent(
+  selector: string,
+  attribute: "content" | "property",
+  value: string,
+) {
+  const el = document.querySelector(selector);
+  if (el) el.setAttribute(attribute, value);
+}
+
 function DocumentEffects({ lang, copy }: { lang: Lang; copy: CopyPack }) {
   useEffect(() => {
     document.documentElement.lang = lang;
 
+    const title = copy.meta.title;
+    const description = copy.meta.description;
+    const ogImage = new URL(site.profilePhoto, site.canonicalUrl).href;
+
     const titleEl = document.querySelector("title");
-    const descEl = document.querySelector('meta[name="description"]');
-    if (titleEl) titleEl.textContent = copy.meta.title;
-    if (descEl) descEl.setAttribute("content", copy.meta.description);
+    if (titleEl) titleEl.textContent = title;
+
+    setMetaContent('meta[name="description"]', "content", description);
+    setMetaContent('meta[property="og:title"]', "content", title);
+    setMetaContent('meta[property="og:description"]', "content", description);
+    setMetaContent('meta[property="og:url"]', "content", site.canonicalUrl);
+    setMetaContent('meta[property="og:image"]', "content", ogImage);
+    setMetaContent('meta[name="twitter:title"]', "content", title);
+    setMetaContent('meta[name="twitter:description"]', "content", description);
+    setMetaContent('meta[name="twitter:image"]', "content", ogImage);
   }, [lang, copy]);
 
   return null;

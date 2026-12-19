@@ -3,7 +3,6 @@ import { IconArrowRight } from "@/components/icons/IconArrowRight";
 import { IconDownload } from "@/components/icons/IconDownload";
 import { IconLinkedIn } from "@/components/icons/IconLinkedIn";
 import { IconMail } from "@/components/icons/IconMail";
-import { IconPhone } from "@/components/icons/IconPhone";
 import { IconPin } from "@/components/icons/IconPin";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
@@ -11,16 +10,19 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { site } from "@/config/site";
 import { useI18n } from "@/i18n/I18nProvider";
+import { getBookingHref } from "@/lib/booking";
+import { cvDownloadForLang } from "@/lib/cv";
 
 export function ContactSection() {
-  const { copy } = useI18n();
+  const { lang, copy } = useI18n();
   const c = copy.contact;
   const linkedInPath = site.linkedIn.replace(/^https?:\/\/(www\.)?/, "");
+  const cv = cvDownloadForLang(lang);
 
   return (
     <Section
       id="contact"
-      sectionNumber="06"
+      sectionNumber="07"
       containerClassName="contact__grid"
       decor={<div className="blob blob--c" aria-hidden />}
     >
@@ -34,20 +36,11 @@ export function ContactSection() {
             </span>
             <span className="contact__data">
               <span>{c.email}</span>
-              <strong>{site.email}</strong>
-            </span>
-            <CopyEmailButton email={site.email} />
-          </li>
-          <li className="contact__row">
-            <span className="contact__iconbox">
-              <IconPhone />
-            </span>
-            <span className="contact__data">
-              <span>{c.phone}</span>
               <strong>
-                <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
+                <a href={`mailto:${site.email}`}>{site.email}</a>
               </strong>
             </span>
+            <CopyEmailButton email={site.email} />
           </li>
           <li className="contact__row">
             <span className="contact__iconbox">
@@ -76,15 +69,15 @@ export function ContactSection() {
 
       <Reveal className="contact__card" delay="0.15s">
         <p className="contact__quote">{c.quote}</p>
-        <Button href={`mailto:${site.email}`}>
+        <Button href={getBookingHref()}>
+          {c.bookCall}
+          <IconArrowRight />
+        </Button>
+        <Button variant="ghost" href={`mailto:${site.email}`}>
           {c.send}
           <IconArrowRight />
         </Button>
-        <Button
-          variant="ghost"
-          href={site.cvPdf}
-          download={site.cvDownloadName}
-        >
+        <Button variant="ghost" href={cv.href} download={cv.download}>
           <IconDownload />
           {c.pdf}
         </Button>
