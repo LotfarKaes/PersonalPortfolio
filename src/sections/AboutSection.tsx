@@ -21,7 +21,6 @@ export function AboutSection() {
         <Reveal className="about__text">
           <p>{a.p1}</p>
           <p>{a.p2}</p>
-          <p>{a.p3}</p>
         </Reveal>
 
         <Reveal className="card facts" delay="0.15s">
@@ -58,10 +57,11 @@ export function AboutSection() {
 
       <Reveal>
         <ChipList className="about__chips mt-6">
-          <Chip soft>{a.chip1}</Chip>
-          <Chip soft>{a.chip2}</Chip>
-          <Chip soft>{a.chip3}</Chip>
-          <Chip soft>{a.chip4}</Chip>
+          {a.chips.map((label) => (
+            <Chip key={label} soft>
+              {label}
+            </Chip>
+          ))}
         </ChipList>
       </Reveal>
 

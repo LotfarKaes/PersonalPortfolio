@@ -8,7 +8,7 @@ export const COPY = {
       title:
         "Lotfar Kaes · Senior Full-Stack Developer · MVP & Next.js, Malmö",
       description:
-        "Lotfar Kaes — senior full-stack developer in Malmö (8+ years). React, Next.js, TypeScript, Node.js. MVP rescue, auth, payments, and safe launches for clients in Sweden and remote EU.",
+        "Lotfar Kaes — senior full-stack developer in Malmö (10+ years). React, Next.js, TypeScript, Node.js. MVP rescue, auth, payments, and safe launches for clients in Sweden and remote EU.",
     },
     skip: "Skip to content",
     nav: {
@@ -24,14 +24,21 @@ export const COPY = {
     },
     lang: { group: "Choose language", en: "English", sv: "Swedish" },
     theme: { label: "Toggle dark mode", title: "Toggle theme" },
-    menu: { open: "Open menu", close: "Close menu", cta: "Book a call" },
+    menu: { open: "Open menu", close: "Close menu", cta: "Book a call (email)" },
     hero: {
-      badge: "Senior full-stack · 8+ years",
+      badge: "Senior full-stack · 10+ years",
       greeting:
         'Hi, I\'m <span class="swash">Lotfar Kaes</span><span class="dot">.</span>',
-      summary:
-        "I combine solid backends with fast interfaces in React, Next.js and TypeScript. Over eight years I've shipped CRM, e-commerce and business systems — and today I build my own products with AI and cloud tech.",
-      ctaBook: "Book a call",
+      summary: [
+        "A full-stack developer based in Malmö with 10+ years of experience building business applications.",
+        "I develop complete web solutions, from frontend and backend to databases and deployment, using technologies like React, Next.js, TypeScript and C#/.NET.",
+        "After 8 years at Vessinge IT, I'm now freelancing, building products and developing custom solutions for clients.",
+        "I'm open to full-time opportunities in Skåne, Copenhagen, and remote positions worldwide.",
+      ],
+      ctaBook: "Book a call (email)",
+      ctaLinkedIn: "Message on LinkedIn",
+      ctaPricing: "See launch pricing",
+      appKlarPrefix: "Founder,",
       ctaPdf: "Download CV (English PDF)",
       availability:
         "Available for MVP projects and consulting in Sweden and remote EU.",
@@ -53,12 +60,12 @@ export const COPY = {
       step5: "— full section in Step 5",
     },
     footer: "Built with React, Tailwind CSS and TypeScript.",
+    footerAppKlar: "Founder, AppKlar — launches & pricing at",
     about: {
       eyebrow: "( 01 ) — About",
       title: "Who I am and <em>how I work</em>",
-      p1: "As a full-stack developer I've built scalable web platforms and business-critical systems for over eight years. I combine PHP, C#/.NET and Node.js backends with modern front ends in React, Next.js, Vue.js, TypeScript and Tailwind.",
-      p2: "At Vessinge IT I led development of CRM, e-commerce, HR and property systems. I designed APIs and microservices, talked requirements with clients and turned them into software people actually enjoy using.",
-      p3: "Since early 2026 I run my own SaaS products from idea to production — with LLM integration, cloud hosting and a stack I know deeply: Next.js, Prisma, PostgreSQL and Git.",
+      p1: "I enjoy solving real business problems through simple, reliable software. I work closely with clients to understand their needs, suggest practical solutions and turn ideas into applications that are easy to use and maintain.",
+      p2: "I take responsibility throughout the development process, from planning and problem-solving to implementation and delivery. I value clean code, clear communication, attention to detail and building solutions that make everyday work easier.",
       factsLabel: "Quick facts",
       factsTitle: "Quick facts",
       factName: "Name",
@@ -69,13 +76,18 @@ export const COPY = {
       factWork: "Ways of working",
       factWorkVal: "Agile · TDD · SCRUM",
       factLangVal: "Swedish · English",
-      chip1: "Client-focused",
-      chip2: "Code review & TDD",
-      chip3: "API design",
-      chip4: "Team player",
-      githubTitle: "Git workflow in practice",
-      githubIntro:
-        "Daily commits, reviews and shipping — a snapshot of my public GitHub activity (heatmap).",
+      chips: [
+        "Client-focused",
+        "Code Review & TDD",
+        "API Design",
+        "Technical Leadership",
+        "Agile & Scrum",
+        "Team Player",
+        "Problem Solving",
+        "System Design",
+      ],
+      githubTitle: "GitHub Activity",
+      githubIntro: "A snapshot of my coding activity, including commits, contributions and ongoing development.",
       githubStatHighlight: "1,472",
       githubStatLabel: "contributions in the last year",
       githubCaption:
@@ -86,9 +98,8 @@ export const COPY = {
     },
     skills: {
       eyebrow: "( 02 ) — Tech",
-      title: "Skills I <em>ship with</em>",
-      intro:
-        "Grouped by area — what I use to take products from prototype to production (no vanity scores).",
+      title: "Skills & <em>Technologies</em>",
+      intro: "The tools and technologies I use to build, develop and deliver real-world applications.",
       groupFrontend: "Frontend",
       groupBackend: "Backend & data",
       groupAiCloud: "AI & cloud",
@@ -101,19 +112,17 @@ export const COPY = {
       e1role:
         'Independent software developer <span class="at">· Self-employed</span>',
       e1desc:
-        "I design, build and operate my own SaaS products end to end. Stack: Next.js, React, Node.js, Tailwind, Prisma, PostgreSQL, TypeScript and Git. LLM and cloud services where they make the product better.",
+        "I design, build and deliver custom web applications for clients, develop and manage my own SaaS products, and integrate LLM APIs and cloud services to create intelligent features and automate business processes.",
       e2when: "Dec 2017 — Nov 2025",
       e2role:
         'Software developer <span class="at">· Vessinge IT, Malmö</span>',
       e2desc:
-        "I led full-stack delivery of business systems: CRM, e-commerce, HR and property platforms. Backend in Laravel and C#, front end in Vue and React, faster releases with Docker and Linux. Code review, refactoring and TDD were part of daily work.",
-      e2lead:
-        "Led small teams of 4–5 with Scrum practices: stakeholders, requirements, sprint planning and task distribution.",
+        "Full-stack developer at Vessinge IT in Malmö, delivering custom B2B web applications from requirements through production support. Systems: online skills-testing for recruiters, CRM, surveys, invoicing, reporting, e-commerce, employee management, real estate services. Owned features from client meetings through release: requirements, backend, APIs, frontend, and support after go-live. Worked in small Agile/Scrum teams with direct customer contact.",
       e3when: "Nov 2016 — Jun 2017",
       e3role:
         'Systems developer <span class="at">· Barkfors Fleet AB, Malmö</span>',
       e3desc:
-        "I improved a transport management system for fleet operators. C#, SQL, MVC/MVVM and responsive UI with HTML, CSS, JavaScript and jQuery — including Telerik Kendo and DevExpress.",
+        "Developed a comprehensive transport management system, enhancing daily operations for transport companies. Customized modules and implemented new features based on client requirements, improving user satisfaction. Conducted thorough reviews and testing of team members' features, ensuring high-quality deliverables.",
     },
     projects: {
       eyebrow: "( 04 ) — Projects",
@@ -157,25 +166,25 @@ export const COPY = {
     },
     services: {
       eyebrow: "( 05 ) — Services",
-      title: "I finish AI-built MVPs and take them <em>live safely</em>",
+      title: "From ideas to <em>production-ready applications</em>",
       intro:
-        "AI can build a first version fast. I handle the hard last part: login security, database, payments, deployment, backups and bug fixes. Senior full-stack developer in Malmö, 8+ years, React/Next.js/TypeScript/Node.js.",
-      card1Title: "MVP Rescue",
+        "I help businesses turn ideas and requirements into reliable, user-friendly web applications. With 10+ years of full-stack development experience, I handle the entire process, from planning and development to deployment and ongoing improvements.",
+      card1Title: "Custom Web Applications",
       card1Text:
-        "Stuck after Lovable, Bolt, or Replit? I audit the codebase, fix auth and data, and get you to a deployable production build.",
-      card2Title: "MVP Build",
+        "Build tailored software that fits your business needs, improves workflows and solves real problems.",
+      card2Title: "MVP Development",
       card2Text:
-        "From validated idea to live product in about two weeks — scope, build, and launch with handover docs.",
-      card3Title: "WordPress → Next.js",
+        "Turn your idea into a working product, or improve an existing MVP and prepare it for real users.",
+      card3Title: "Application Modernisation",
       card3Text:
-        "Faster, modern site with the same content story — careful migration so you keep Google ranking and URLs.",
-      processTitle: "How we work",
-      step1: "1 — Audit",
-      step2: "2 — Fixed sprint plan",
-      step3: "3 — Build",
-      step4: "4 — Launch + handover",
-      ctaBook: "Book a call",
-      ctaProducts: "See live products",
+        "Improve existing systems, upgrade outdated technologies and migrate to modern platforms without losing sight of performance, functionality and SEO.",
+      processTitle: "How I work",
+      step1: "Understand & Plan — Discuss your needs, goals and requirements.",
+      step2: "Plan & Estimate — Define the scope, timeline and priorities.",
+      step3: "Develop & Test — Build, review and refine the solution.",
+      step4: "Launch & Handover — Deploy the application and provide documentation.",
+      ctaLinkedIn: "Message on LinkedIn",
+      ctaBook: "Book a call (email)",
     },
     references: {
       eyebrow: "( 06 ) — References",
@@ -211,7 +220,7 @@ export const COPY = {
       copied: "Email copied",
       quote:
         '"I like turning complex needs into software people actually want to use."',
-      bookCall: "Book a call",
+      bookCall: "Book a call (email)",
       send: "Send email",
       pdf: "Download CV (English PDF)",
     },
@@ -228,7 +237,7 @@ export const COPY = {
       title:
         "Lotfar Kaes · Senior fullstack-utvecklare · MVP & Next.js, Malmö",
       description:
-        "Lotfar Kaes — senior fullstackutvecklare i Malmö (8+ år). React, Next.js, TypeScript, Node.js. MVP-räddning, inloggning, betalningar och säkra lanseringar i Sverige och remote EU.",
+        "Lotfar Kaes — senior fullstackutvecklare i Malmö (10+ år). React, Next.js, TypeScript, Node.js. MVP-räddning, inloggning, betalningar och säkra lanseringar i Sverige och remote EU.",
     },
     skip: "Hoppa till innehåll",
     nav: {
@@ -244,14 +253,21 @@ export const COPY = {
     },
     lang: { group: "Välj språk", en: "Engelska", sv: "Svenska" },
     theme: { label: "Byt mörkt/ljust läge", title: "Byt tema" },
-    menu: { open: "Öppna meny", close: "Stäng meny", cta: "Boka samtal" },
+    menu: { open: "Öppna meny", close: "Stäng meny", cta: "Boka samtal (e-post)" },
     hero: {
-      badge: "Senior fullstack · 8+ års erfarenhet",
+      badge: "Senior fullstack · 10+ års erfarenhet",
       greeting:
         'Hej, jag är <span class="swash">Lotfar Kaes</span><span class="dot">.</span>',
-      summary:
-        "Jag förenar stabil backend med snabba gränssnitt i React, Next.js och TypeScript. Under åtta år har jag levererat CRM-, e-handels- och affärssystem — och bygger i dag egna produkter med AI och molnteknik.",
-      ctaBook: "Boka samtal",
+      summary: [
+        "En fullstackutvecklare i Malmö med 10+ års erfarenhet av att bygga affärsapplikationer.",
+        "Jag utvecklar kompletta webblösningar — från frontend och backend till databaser och driftsättning — med teknik som React, Next.js, TypeScript och C#/.NET.",
+        "Efter 8 år på Vessinge IT arbetar jag nu som freelance, bygger produkter och utvecklar skräddarsydda lösningar åt kunder.",
+        "Jag är öppen för heltid i Skåne, Köpenhamn och remote-uppdrag världen över.",
+      ],
+      ctaBook: "Boka samtal (e-post)",
+      ctaLinkedIn: "Meddelande på LinkedIn",
+      ctaPricing: "Se lanseringspriser",
+      appKlarPrefix: "Grundare,",
       ctaPdf: "Ladda ner CV (Svenska PDF)",
       availability:
         "Tillgänglig för MVP-projekt och konsultuppdrag i Sverige och remote inom EU.",
@@ -273,12 +289,12 @@ export const COPY = {
       step5: "— hela sektionen i steg 5",
     },
     footer: "Byggd med React, Tailwind CSS och TypeScript.",
+    footerAppKlar: "Grundare, AppKlar — lansering och priser på",
     about: {
       eyebrow: "( 01 ) — Om mig",
       title: "Vem jag är och <em>hur jag jobbar</em>",
-      p1: "Som fullstackutvecklare har jag byggt skalbara webbplattformar och affärskritiska system i över åtta år. Jag kombinerar backend i PHP, C#/.NET och Node.js med moderna gränssnitt i React, Next.js, Vue.js, TypeScript och Tailwind.",
-      p2: "På Vessinge IT ledde jag utvecklingen av CRM-, e-handels-, personaladministrations- och fastighetssystem. Jag designade API:er och mikrotjänster, pratade med kunder om krav och omsatte dem till lösningar som är enkla att använda.",
-      p3: "Sedan starten av 2026 driver jag egna SaaS-produkter från idé till produktion — med LLM-integration, molndrift och ett stack jag kan på riktigt: Next.js, Prisma, PostgreSQL och Git.",
+      p1: "Jag gillar att lösa konkreta affärsproblem med enkel, pålitlig mjukvara. Jag jobbar nära kunder för att förstå behov, föreslå praktiska lösningar och omsätta idéer till applikationer som är lätta att använda och underhålla.",
+      p2: "Jag tar ansvar genom hela utvecklingsprocessen — från planering och problemlösning till implementation och leverans. Jag värdesätter ren kod, tydlig kommunikation, noggrannhet och lösningar som gör vardagen enklare.",
       factsLabel: "Snabbinfo",
       factsTitle: "Snabbinfo",
       factName: "Namn",
@@ -289,13 +305,18 @@ export const COPY = {
       factWork: "Arbetssätt",
       factWorkVal: "Agilt · TDD · SCRUM",
       factLangVal: "Svenska · Engelska",
-      chip1: "Kundorienterad",
-      chip2: "Kodgranskning & TDD",
-      chip3: "API-design",
-      chip4: "Teamspelare",
-      githubTitle: "Git i vardagen",
-      githubIntro:
-        "Dagliga commits, granskningar och leveranser — en ögonblicksbild av min offentliga GitHub-aktivitet.",
+      chips: [
+        "Kundorienterad",
+        "Kodgranskning & TDD",
+        "API-design",
+        "Tekniskt ledarskap",
+        "Agile & Scrum",
+        "Teamspelare",
+        "Problemlösning",
+        "Systemdesign",
+      ],
+      githubTitle: "GitHub-aktivitet",
+      githubIntro: "En ögonblicksbild av min kodaktivitet — commits, bidrag och pågående utveckling.",
       githubStatHighlight: "1 472",
       githubStatLabel: "bidrag det senaste året",
       githubCaption:
@@ -306,9 +327,8 @@ export const COPY = {
     },
     skills: {
       eyebrow: "( 02 ) — Teknik",
-      title: "Kompetens jag <em>levererar med</em>",
-      intro:
-        "Grupperat efter område — det jag använder för att ta produkter från prototyp till drift (inga procenttal).",
+      title: "Kompetens & <em>teknik</em>",
+      intro: "Verktyg och tekniker jag använder för att bygga, utveckla och leverera applikationer i praktiken.",
       groupFrontend: "Frontend",
       groupBackend: "Backend & data",
       groupAiCloud: "AI & moln",
@@ -321,19 +341,17 @@ export const COPY = {
       e1role:
         'Självständig mjukvaruutvecklare <span class="at">· Egenföretagare</span>',
       e1desc:
-        "Jag designar, bygger och driftsätter egna SaaS-produkter — hela kedjan från idé till produktion. Stack: Next.js, React, Node.js, Tailwind, Prisma, PostgreSQL, TypeScript och Git. LLM- och molntjänster ingår där de gör produkten bättre.",
+        "Jag designar, bygger och levererar skräddarsydda webbapplikationer åt kunder, utvecklar och driver egna SaaS-produkter och integrerar LLM-API:er och molntjänster för smarta funktioner och automatiserade affärsprocesser.",
       e2when: "dec 2017 — nov 2025",
       e2role:
         'Mjukvaruutvecklare <span class="at">· Vessinge IT, Malmö</span>',
       e2desc:
-        "Jag ledde fullstackutvecklingen av företagssystem: CRM, e-handel, personaladministration och fastighetsplattformar. Jag byggde backend i Laravel och C#, frontend i Vue och React, och effektiviserade release med Docker och Linux. Kodgranskning, refaktorering och TDD var en naturlig del av vardagen.",
-      e2lead:
-        "Ledde mindre team på 4–5 personer med Scrum: intressenter, krav, sprintplanering och fördelning av uppgifter.",
+        "Fullstackutvecklare på Vessinge IT i Malmö med skräddarsydda B2B-webbapplikationer från krav till produktionssupport. System: kompetenstester online för rekryterare, CRM, enkäter, fakturering, rapportering, e-handel, personalhantering och fastighetstjänster. Ägde funktioner från kundmöten till release: krav, backend, API:er, frontend och support efter lansering. Arbetade i små Agile/Scrum-team med direkt kundkontakt.",
       e3when: "nov 2016 — jun 2017",
       e3role:
         'Systemutvecklare <span class="at">· Barkfors Fleet AB, Malmö</span>',
       e3desc:
-        "Jag vidareutvecklade ett transportledningssystem för att göra vardagen enklare för transportföretag. C#, SQL, MVC/MVVM och responsiva gränssnitt med HTML, CSS, JavaScript och jQuery — inklusive Telerik Kendo och DevExpress.",
+        "Utvecklade ett omfattande transportledningssystem som förbättrade vardagen för transportföretag. Anpassade moduler och implementerade nya funktioner utifrån kundkrav, vilket ökade användarnöjdheten. Granskade och testade teammedlemmars funktioner noggrant för att säkerställa hög kvalitet i leveranserna.",
     },
     projects: {
       eyebrow: "( 04 ) — Projekt",
@@ -377,26 +395,25 @@ export const COPY = {
     },
     services: {
       eyebrow: "( 05 ) — Tjänster",
-      title:
-        "Jag färdigställer AI-byggda MVP:er och tar dem live på ett <em>säkert sätt</em>",
+      title: "Från idéer till <em>produktionsklara applikationer</em>",
       intro:
-        "AI kan bygga en första version snabbt. Jag tar hand om den svåra slutdelen: säker inloggning, databas, betalningar, driftsättning, backup och buggfixar. Senior fullstackutvecklare i Malmö, 8+ års erfarenhet, React/Next.js/TypeScript/Node.js.",
-      card1Title: "MVP-räddning",
+        "Jag hjälper företag att omsätta idéer och krav till pålitliga, användarvänliga webbapplikationer. Med 10+ års fullstack-erfarenhet tar jag hela processen — från planering och utveckling till driftsättning och fortsatta förbättringar.",
+      card1Title: "Skräddarsydda webbapplikationer",
       card1Text:
-        "Fastnat efter Lovable, Bolt eller Replit? Jag granskar koden, fixar auth och data och får dig till en deploybar produktionsversion.",
-      card2Title: "MVP-bygge",
+        "Mjukvara anpassad efter er verksamhet som förbättrar arbetsflöden och löser konkreta problem.",
+      card2Title: "MVP-utveckling",
       card2Text:
-        "Från validerad idé till live produkt på cirka två veckor — scope, bygge och lansering med överlämningsdokumentation.",
-      card3Title: "WordPress → Next.js",
+        "Förvandla en idé till en fungerande produkt, eller förbättra en befintlig MVP inför riktiga användare.",
+      card3Title: "Applikationsmodernisering",
       card3Text:
-        "Snabbare, modern sajt med samma innehåll — noggrann migrering så du behåller Google-ranking och URL:er.",
-      processTitle: "Så jobbar vi",
-      step1: "1 — Audit",
-      step2: "2 — Fast sprintplan",
-      step3: "3 — Bygge",
-      step4: "4 — Lansering + överlämning",
-      ctaBook: "Boka samtal",
-      ctaProducts: "Se live-produkter",
+        "Förbättra befintliga system, uppgradera föråldrade tekniker och migrera till moderna plattformar utan att tappa prestanda, funktion eller SEO.",
+      processTitle: "Så jobbar jag",
+      step1: "Förstå & planera — Vi går igenom behov, mål och krav.",
+      step2: "Plan & uppskattning — Scope, tidsplan och prioriteringar.",
+      step3: "Utveckla & testa — Bygga, granska och förfina lösningen.",
+      step4: "Lansera & överlämna — Driftsätta applikationen och lämna dokumentation.",
+      ctaLinkedIn: "Meddelande på LinkedIn",
+      ctaBook: "Boka samtal (e-post)",
     },
     references: {
       eyebrow: "( 06 ) — Referenser",
@@ -432,7 +449,7 @@ export const COPY = {
       copied: "E-post kopierad",
       quote:
         "“Jag gillar att göra komplexa behov enkla i mjukvara som folk faktiskt vill använda.”",
-      bookCall: "Boka samtal",
+      bookCall: "Boka samtal (e-post)",
       send: "Skicka e-post",
       pdf: "Ladda ner CV (Svenska PDF)",
     },

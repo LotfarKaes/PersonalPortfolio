@@ -1,4 +1,5 @@
 import type { AnchorHTMLAttributes } from "react";
+import { site } from "@/config/site";
 import { cn } from "@/lib/cn";
 import { IconLeaf } from "@/components/icons/IconLeaf";
 
@@ -21,9 +22,7 @@ export function Brand({
       onClick={onClick}
     >
       <IconLeaf className="icon" />
-      <span>
-        lotfar<em>.</em>kaes
-      </span>
+      <span>{site.fullName}</span>
     </a>
   );
 }

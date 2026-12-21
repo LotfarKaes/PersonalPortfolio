@@ -2,6 +2,7 @@ import { IconArrowRight } from "@/components/icons/IconArrowRight";
 import { IconCode } from "@/components/icons/IconCode";
 import { IconCloud } from "@/components/icons/IconCloud";
 import { IconDownload } from "@/components/icons/IconDownload";
+import { IconExternal } from "@/components/icons/IconExternal";
 import { IconLinkedIn } from "@/components/icons/IconLinkedIn";
 import { IconMail } from "@/components/icons/IconMail";
 import { IconPin } from "@/components/icons/IconPin";
@@ -44,10 +45,39 @@ export function HeroSection() {
             </span>
           </p>
 
-          <p className="hero__summary">{h.summary}</p>
+          <div className="hero__summary">
+            {h.summary.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+
+          <p className="hero__appklar">
+            {h.appKlarPrefix}{" "}
+            <a href={site.appKlarUrl} target="_blank" rel="noopener noreferrer">
+              AppKlar
+              <IconExternal />
+            </a>
+          </p>
 
           <div className="hero__cta">
-            <Button href={getBookingHref()}>
+            <Button
+              href={site.linkedIn}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {h.ctaLinkedIn}
+              <IconArrowRight />
+            </Button>
+            <Button
+              variant="ghost"
+              href={site.appKlarUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {h.ctaPricing}
+              <IconExternal />
+            </Button>
+            <Button variant="ghost" href={getBookingHref()}>
               {h.ctaBook}
               <IconArrowRight />
             </Button>
@@ -97,7 +127,7 @@ export function HeroSection() {
             <p className="profile-card__role">{h.role}</p>
             <ul className="profile-card__stats">
               <li>
-                <strong>8+</strong>
+                <strong>10+</strong>
                 <span>{h.stat1}</span>
               </li>
               <li>

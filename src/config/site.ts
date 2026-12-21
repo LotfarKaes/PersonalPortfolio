@@ -5,11 +5,12 @@
 export const BOOKING_LINK = "BOOKING_LINK";
 
 export const site = {
-  brand: "lotfar.kaes",
+  brand: "Lotfar Kaes",
   fullName: "Lotfar Kaes",
   email: "lotfar.kaes@gmail.com",
   location: "Hyllie, Malmö",
   linkedIn: "https://www.linkedin.com/in/lotfar-kaes/",
+  appKlarUrl: "https://appklar.se",
   githubUrl: "https://github.com/LotfarKaes",
   githubContributionsImage: "/assets/github-contributions.png",
   /** Add `public/assets/Lotfar_Kaes_CV_English.pdf` and keep this path in sync. */

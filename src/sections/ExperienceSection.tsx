@@ -25,11 +25,6 @@ export function ExperienceSection() {
                 dangerouslySetInnerHTML={{ __html: e[item.roleKey] }}
               />
               <p className="timeline__desc">{e[item.descKey]}</p>
-              {"leadKey" in item ? (
-                <p className="timeline__desc timeline__desc--lead">
-                  {e[item.leadKey]}
-                </p>
-              ) : null}
               <TagList tags={item.tags} />
             </Reveal>
           </li>

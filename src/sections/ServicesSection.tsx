@@ -5,8 +5,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { serviceOfferCards } from "@/config/servicesContent";
-import { getBookingHref } from "@/lib/booking";
+import { site } from "@/config/site";
 import { useI18n } from "@/i18n/I18nProvider";
+import { getBookingHref } from "@/lib/booking";
 
 export function ServicesSection() {
   const { copy } = useI18n();
@@ -41,12 +42,13 @@ export function ServicesSection() {
           <li>{s.step4}</li>
         </ol>
         <div className="services__cta">
-          <Button href={getBookingHref()}>
-            {s.ctaBook}
+          <Button href={site.linkedIn} target="_blank" rel="noopener noreferrer">
+            {s.ctaLinkedIn}
             <IconArrowRight />
           </Button>
-          <Button variant="ghost" href="#projects">
-            {s.ctaProducts}
+          <Button variant="ghost" href={getBookingHref()}>
+            {s.ctaBook}
+            <IconArrowRight />
           </Button>
         </div>
       </Reveal>
